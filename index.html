@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Throw</title>
+<link rel="icon" href="images/ball.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="game.js"></script>
+</head>
+<body>
+<main>
+<header><h1>FREE <em>THROW</em></h1><button id="reset">↻ Restart</button></header>
+<div class="panel">
+<div class="stats">
+<div>Score <b id="score">0</b></div>
+<div>Shot <b id="shot">1 / 10</b></div>
+<div>Level <b id="level">1</b></div><div>Streak <b id="streak">0</b></div>
+<div>Best <b id="best">0</b></div>
+</div>
+<div id="court">
+<canvas width="900" height="540" aria-label="Free throw court. Drag the ball down and left to aim and release to shoot."></canvas>
+<output id="feedback" aria-live="polite"></output>
+<div id="finish" hidden><h2>Round complete</h2><p id="result"></p><button id="again">Play again</button></div>
+</div>
+<div class="controls">
+<div>Power <b id="percent"></b></div><div>Angle <b id="degrees"></b></div>
+<button id="guide" aria-pressed="true">Trajectory on</button><button id="shoot">Shoot</button>
+</div>
+</div>
+<p class="help">Pull the ball down and left, then release.<br>← Pull · → Ease · ↑ ↓ Angle · Space Shoot</p>
+</main>
+</body></html>
